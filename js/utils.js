@@ -34,27 +34,13 @@ export function isAlreadyTranslatedText(text) {
 export function isAlreadyTranslated(originalName, currentLabel) {
     if (typeof originalName !== "string" || typeof currentLabel !== "string" ||
         !originalName || !currentLabel) return false;
-    
-    if (currentLabel !== originalName && isAlreadyTranslatedText(currentLabel)) {
+    // 实时翻译修复：仅当当前文本已由本插件翻译过，或本身已经包含中文时才视为已翻译。
+    // 第三方节点常把英文显示名直接写进 label（如 "Number of Guides"），
+    // 旧逻辑会把「与参数名不同的英文」误判为已翻译，导致节点创建后不更新译文。
+    if (isAlreadyTranslatedText(currentLabel)) {
         return true;
     }
-    
-    // V3 API 节点常用 display_name 作为 label（如 name: "horizontal_angle", label: "Horizontal Angle"），
-    // 若 label 仅是 name 的美化形式（大小写/空格/下划线/连字符差异），不视为已翻译
-    const normalize = (s) => s.toLowerCase().replace(/[\s_-]+/g, "");
-    const normalizedLabel = normalize(currentLabel);
-    const shortName = originalName.slice(originalName.lastIndexOf(".") + 1);
-    if (normalizedLabel === normalize(originalName) || normalizedLabel === normalize(shortName)) {
-        return false;
-    }
-
-    if (currentLabel !== originalName && 
-        currentLabel !== originalName.toLowerCase() &&
-        currentLabel !== originalName.toUpperCase()) {
-        return true;
-    }
-    
-    return false;
+    return /[\u3400-\u9fff\uf900-\ufaff]/.test(currentLabel);
 }
 
 export const nativeTranslatedSettings = [

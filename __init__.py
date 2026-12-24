@@ -30,7 +30,7 @@ except ImportError:
     iter_templates = None
 
 # 插件版本信息
-VERSION = "1.0.0"
+VERSION = "1.1.0"
 # 插件名称
 ADDON_NAME = "ComfyUI-ZH-Complete"
 # ComfyUI 主程序路径
