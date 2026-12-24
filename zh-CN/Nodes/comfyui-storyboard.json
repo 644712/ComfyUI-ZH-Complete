@@ -1,0 +1,22 @@
+{
+  "StoryboardImageGen": {
+    "title": "分镜图像生成",
+    "inputs": {
+      "model": "模型",
+      "positive": "正面提示词",
+      "negative": "负面提示词",
+      "latent_image": "Latent"
+    },
+    "widgets": {
+      "seed": "随机种子",
+      "steps": "采样步数",
+      "cfg": "CFG缩放因子",
+      "sampler_name": "采样器",
+      "scheduler": "调度器",
+      "denoise": "去噪强度"
+    },
+    "outputs": {
+      "latent": "Latent"
+    }
+  }
+}

@@ -1,0 +1,309 @@
+{
+  "AddAudio": {
+    "title": "🔥添加音频",
+    "inputs": {},
+    "widgets": {
+      "video_path": "视频路径",
+      "audio_from": "音频来源",
+      "file_path": "文件路径",
+      "delay_play": "延迟播放",
+      "output_path": "输出路径"
+    },
+    "outputs": {
+      "video_complete_path": "视频完整路径",
+      "string": "文本/字符串"
+    },
+    "description": " 作用是给视频添加音频\n 音频可以来源于音频文件，也可以来源于视频文件。"
+  },
+  "AddImgWatermark": {
+    "title": "🔥视频添加图像水印",
+    "inputs": {},
+    "widgets": {
+      "video_path": "视频路径",
+      "output_path": "视频输出路径",
+      "watermark_image": "水印图像路径",
+      "watermark_img_width": "水印图像宽度",
+      "position_x": "X 位置",
+      "position_y": "Y 位置"
+    },
+    "outputs": {
+      "video_complete_path": "视频完整路径",
+      "string": "文本/字符串"
+    },
+    "description": " 作用是在视频上添加图片水印"
+  },
+  "AddTextWatermark": {
+    "title": "🔥视频添加文本水印",
+    "inputs": {},
+    "widgets": {
+      "video_path": "视频路径",
+      "output_path": "输出路径",
+      "font_file": "字体文件",
+      "font_size": "字体大小",
+      "font_color": "字体颜色",
+      "text": "文本",
+      "position_x": "X 位置",
+      "position_y": "Y 位置"
+    },
+    "outputs": {
+      "video_path": "视频路径",
+      "output_path": "输出路径",
+      "string": "字符串"
+    },
+    "description": " 作用是在视频上添加文字水印 \n 支持中英文，需要将中文字体放入插件fonts目录下"
+  },
+  "ExtractAudio": {
+    "title": "🔥提取音频",
+    "inputs": {},
+    "widgets": {
+      "video_path": "视频路径",
+      "output_path": "输出路径",
+      "audio_format": "音频格式"
+    },
+    "outputs": {
+      "audio_complete_path": "音频完整路径",
+      "string": "字符串"
+    },
+    "description": " 作用是提取视频中的音频\n 保存音频格式，包括 .m4a，.mp3，.wav，.aac，.flac，.wma，.ogg，.ac3，.amr，.aiff，.opus，.m4b，.caf，.dts 等等。"
+  },
+  "Frames2Video": {
+    "title": "🔥序列帧转视频",
+    "inputs": {},
+    "widgets": {
+      "frame_path": "帧路径",
+      "fps": "帧率",
+      "video_name": "视频名称",
+      "output_path": "输出路径",
+      "device": "设备",
+      "audio_path": "音频路径"
+    },
+    "outputs": {
+      "frame_path": "帧路径",
+      "output_path": "输出路径",
+      "string": "字符串"
+    },
+    "description": " 手动输入路径，路径不要有引号"
+  },
+  "ImageCopy": {
+    "title": "🔥图像复制",
+    "inputs": {
+      "image_paths": "图像路径",
+      "output_path": "输出路径"
+    },
+    "widgets": {
+      "image_paths": "图像路径",
+      "output_path": "输出路径"
+    },
+    "outputs": {
+      "image_paths": "图像路径",
+      "image_length": "图像数量",
+      "output_path": "输出路径",
+      "string": "文本/字符串"
+    }
+  },
+  "ImagePath2Tensor": {
+    "title": "🔥图像路径转张量",
+    "inputs": {
+      "image_paths": "图像路径"
+    },
+    "widgets": {},
+    "outputs": {
+      "image": "图像",
+      "image_count": "图像数量"
+    }
+  },
+  "ImagesSave": {
+    "title": "🔥保存图像",
+    "inputs": {
+      "images": "图像",
+      "output_path": "输出路径"
+    },
+    "widgets": {
+      "output_path": "输出路径"
+    },
+    "outputs": {
+      "image_length": "图像数量",
+      "int": "整数"
+    }
+  },
+  "LoadImageFromDir": {
+    "title": "🔥从目录加载图像",
+    "inputs": {},
+    "widgets": {
+      "images_path": "图像路径",
+      "start_index": "起始索引",
+      "length": "长度"
+    },
+    "outputs": {
+      "images_path": "图像路径",
+      "list": "列表"
+    }
+  },
+  "MergingVideoByPlenty": {
+    "title": "🔥批量合并视频",
+    "inputs": {},
+    "widgets": {
+      "video_path": "视频路径",
+      "output_path": "输出路径"
+    },
+    "outputs": {
+      "video_complete_path": "视频完整路径",
+      "string": "文本/字符串"
+    },
+    "description": " 作用是把多个编码格式、分辨率、帧率都一样的短视频合并成长视频。\n 要求该视频路径下所有视频的编码格式、帧率以及分辨率一样。"
+  },
+  "MergingVideoByTwo": {
+    "title": "🔥合并视频",
+    "inputs": {},
+    "widgets": {
+      "video1_path": "视频_1 路径",
+      "video2_path": "视频_2 路径",
+      "device": "设备",
+      "resolution_reference": "分辨率参考",
+      "output_path": "输出路径"
+    },
+    "outputs": {
+      "video_complete_path": "视频完整路径",
+      "string": "文本/字符串"
+    },
+    "description": " 作用是合并两个视频，比如把两个一小时的视频合并成一个时长为2小时的视频\n 合并后的视频尺寸是多少，可以参考第一个视频或者第二个视频。"
+  },
+  "MultiCuttingVideo": {
+    "title": "🔥视频多次剪辑",
+    "inputs": {},
+    "widgets": {
+      "video_path": "视频路径",
+      "output_path": "输出路径",
+      "segment_time": "片段时间"
+    },
+    "outputs": {
+      "video_complete_path": "视频完整路径",
+      "string": "文本/字符串"
+    },
+    "description": " 作用是把一个视频切割成若干个视频。\n 切割的每个视频长度，单位为秒，需要注意的是，它是根据关键帧切割视频的，所以时间不能太短。因为不能保证每一段视频都有关键帧，所以每一段视频时长不一定都一样，只是最接近的。"
+  },
+  "PipVideo": {
+    "title": "🔥画中画视频",
+    "inputs": {},
+    "widgets": {
+      "video1_path": "视频_1 路径",
+      "video2_path": "视频_2 路径",
+      "device": "设备",
+      "use_audio": "使用音频",
+      "use_duration": "使用时长",
+      "align_type": "对齐类型",
+      "pip_fg_zoom": "画中画前景缩放",
+      "output_path": "输出路径",
+      "scale_and_crop": "缩放和裁剪",
+      "fps": "帧率",
+      "is_chromakey": "是否进行绿幕抠像"
+    },
+    "outputs": {
+      "video_complete_path": "视频完整路径",
+      "width": "宽度",
+      "height": "高度",
+      "duration": "持续时间",
+      "fps": "帧率"
+    },
+    "description": " 画中画背景缩放系数，越大前景画面越小，值为背景宽高的缩小倍数。\n 最终视频的帧率，默认为30.0，设置为0将使用video2的帧率，设置为1为将使用video2的帧率。"
+  },
+  "SingleCuttingVideo": {
+    "title": "🔥视频剪辑",
+    "inputs": {},
+    "widgets": {
+      "video_path": "视频路径",
+      "output_path": "输出路径",
+      "start_time": "开始时间",
+      "end_time": "结束时间"
+    },
+    "outputs": {
+      "video_complete_path": "视频完整路径",
+      "string": "文本/字符串"
+    },
+    "description": " 作用是切割指定视频中某个时间段的视频。"
+  },
+  "StitchingVideo": {
+    "title": "🔥拼接视频",
+    "inputs": {},
+    "widgets": {
+      "video1_path": "视频_1 路径",
+      "video2_path": "视频_2 路径",
+      "device": "设备",
+      "use_audio": "选择使用目标音频",
+      "stitching_type": "拼接类型",
+      "output_path": "输出路径",
+      "scale_and_crop": "缩放和裁剪"
+    },
+    "outputs": {
+      "video_complete_path": "视频完整路径",
+      "string": "文本/字符串"
+    },
+    "description": " 作用是拼接两个视频，分成水平拼接和垂直拼接两种拼接方式。"
+  },
+  "Video2Frames": {
+    "title": "🔥视频转序列帧",
+    "inputs": {},
+    "widgets": {
+      "video_path": "视频路径",
+      "output_path": "输出路径",
+      "frames_max_width": "帧最大宽度"
+    },
+    "outputs": {
+      "string": "字符串",
+      "frame_path": "帧路径",
+      "fps": "帧率",
+      "audio_path": "音频路径",
+      "total_frames": "总帧数",
+      "output_path": "输出路径",
+      "int": "整数"
+    },
+    "description": " 帧最大宽度\n 默认为0，表示不缩放视频，如果 帧最大宽度 大于视频实际宽度，则视频不会被放大，保持原宽度，如果 帧最大宽度 小于视频实际宽度，则视频会被缩小。"
+  },
+  "VideoFlip": {
+    "title": "🔥翻转视频",
+    "inputs": {},
+    "widgets": {
+      "video_path": "视频路径",
+      "output_path": "输出路径",
+      "flip_type": "翻转类型"
+    },
+    "outputs": {
+      "video_complete_path": "视频完整路径",
+      "string": "文本/字符串"
+    },
+    "description": "  作用是翻转视频\n horizontal水平翻转，vertical垂直翻转，both水平加垂直翻转。"
+  },
+  "VideoPlayback": {
+    "title": "🔥播放视频",
+    "inputs": {},
+    "widgets": {
+      "video_path": "视频路径",
+      "output_path": "输出路径",
+      "reverse_audio": "倒放音频"
+    },
+    "outputs": {
+      "video_complete_path": "视频完整路径",
+      "string": "文本/字符串"
+    },
+    "description": "  作用是倒放视频"
+  },
+  "VideoTransition": {
+    "title": "🔥视频转场",
+    "inputs": {},
+    "widgets": {
+      "video1_path": "视频_1 路径",
+      "video2_path": "视频_2 路径",
+      "reference_video": "参考视频",
+      "device": "设备",
+      "transition": "转场",
+      "transition_duration": "转场时长",
+      "offset": "偏移量",
+      "output_path": "输出路径"
+    },
+    "outputs": {
+      "video_complete_path": "视频完整路径",
+      "string": "文本/字符串"
+    },
+    "description": "给两个视频添加转场过渡动画效果。"
+  }
+}

@@ -1,0 +1,14 @@
+[project]
+name = "ComfyUI-ZH-Complete"
+description = "ComfyUI 简体中文完整汉化插件：在 ComfyUI-Global-Translation 基础上合并并补充内置节点、常用自定义节点、菜单、设置与提示词的中文译文。"
+version = "1.0.0"
+license = {file = "LICENSE"}
+
+[project.urls]
+Repository = "https://github.com/644712/ComfyUI-ZH-Complete"
+
+[tool.comfy]
+PublisherId = "644712"
+DisplayName = "ComfyUI 简体中文完整汉化"
+Icon = ""
+includes = []

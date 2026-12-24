@@ -1,0 +1,86 @@
+{
+  "KRestartSamplerSimple": {
+    "title": "K采样器(简易重启)",
+    "inputs": {
+      "model": "模型",
+      "positive": "正向条件",
+      "negative": "负向条件",
+      "latent_image": "Latent"
+    },
+    "widgets": {
+      "seed": "随机种子",
+      "control_after_generate": "运行后操作",
+      "fixed": "固定",
+      "increment": "增加",
+      "decrement": "减少",
+      "randomize": "随机",
+      "steps": "步数",
+      "cfg": "CFG",
+      "sampler_name": "采样器",
+      "scheduler": "调度器",
+      "denoise": "去噪强度",
+      "segments": "分段"
+    },
+    "outputs": {
+      "LATENT": "Latent"
+    }
+  },
+  "KRestartSampler": {
+    "title": "K采样器(重启)",
+    "inputs": {
+      "model": "模型",
+      "positive": "正向条件",
+      "negative": "负向条件",
+      "latent_image": "Latent"
+    },
+    "widgets": {
+      "seed": "随机种子",
+      "control_after_generate": "运行后操作",
+      "fixed": "固定",
+      "increment": "增加",
+      "decrement": "减少",
+      "randomize": "随机",
+      "steps": "步数",
+      "cfg": "CFG",
+      "sampler_name": "采样器",
+      "scheduler": "调度器",
+      "denoise": "去噪强度",
+      "restart_scheduler": "重启调度器",
+      "segments": "分段"
+    },
+    "outputs": {
+      "LATENT": "Latent"
+    }
+  },
+  "KRestartSamplerAdv": {
+    "title": "K采样器(高级重启)",
+    "inputs": {
+      "model": "模型",
+      "positive": "正向条件",
+      "negative": "负向条件",
+      "latent_image": "Latent"
+    },
+    "widgets": {
+      "add_noise": "添加噪声",
+      "noise_seed": "噪声种子",
+      "control_after_generate": "运行后操作",
+      "fixed": "固定",
+      "increment": "增加",
+      "decrement": "减少",
+      "randomize": "随机",
+      "steps": "步数",
+      "cfg": "CFG",
+      "sampler_name": "采样器",
+      "scheduler": "调度器",
+      "denoise": "去噪强度",
+      "start_at_step": "开始去噪步数",
+      "end_at_step": "结束去噪步数",
+      "return_with_leftover_noise": "返回噪声",
+      "restart_scheduler": "重启调度器",
+      "segments": "分段"
+    },
+    "outputs": {
+      "LATENT": "Latent"
+    }
+  }
+}

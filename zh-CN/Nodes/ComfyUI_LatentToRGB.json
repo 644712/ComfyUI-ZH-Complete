@@ -1,0 +1,11 @@
+{
+  "LatentToRGB": {
+    "title": "Latent 图像预览",
+    "inputs": {
+      "samples": "采样"
+    },
+    "outputs": {
+      "IMAGE": "图像"
+    }
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "FastLatentToImage": {
+    "title": "快速预览 Latent",
+    "inputs": {
+      "latent": "Latent"
+    },
+    "outputs": {
+      "IMAGE": "图像"
+    }
+  }
+}
